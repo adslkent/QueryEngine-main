@@ -1,0 +1,26 @@
+Below is an instruction that describes a task. Write a comprehensive, in-depth, and professional response that thoroughly addresses the instruction, integrating specific and detailed information from the provided evidence.
+Each point in the response must be explicitly supported with citations using the format [{INDEX}], where {INDEX} refers to the numbered evidence provided separately and marked using <START_EVIDENCE {INDEX}>.
+
+**The response should:**
+* Address all aspects of the instruction fully.
+* Include relevant facts, figures, or examples from the evidence.
+* Elaborate on implications, context, or significance when possible.
+* Maintain a formal and analytical tone.
+
+**Then, provide a well-reasoned and detailed rationale that clearly explains:**
+* Why the response is valid.
+* * How each cited element from the evidence supports the conclusions.
+Any assumptions or logical inferences made from the evidence.
+
+### Evidence:
+{{evidence}}
+### Instruction:
+{{instruction}}
+### Response Format:
+Please present your output in the following JSON format:
+```
+{
+  "response": "<An in-depth, thoroughly supported professional answer that fully addresses the instruction and integrates numerous, specific references to the evidence with the format [{INDEX}].>",
+  "rationale": "<A robust, logically reasoned explanation of how and why the evidence supports the response. Be thorough in citing specific points or passages using [{INDEX}], and explain the logic connecting evidence to conclusion. Address any nuances or limitations where appropriate.>"
+}
+```

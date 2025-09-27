@@ -1,0 +1,46 @@
+[Evaluation Instructions]
+You are tasked with evaluating the provided answer draft based on the accompanying rationale. Evaluate the draft based on coherence, rationale support, and confidence. Assign scores between 0 and 1 with two decimal places (e.g., 0.41, 0.73, 0.89).
+
+1. Self-Consistency Score (0.00 - 1.00) – Logical coherence of draft & rationale:
+    * 0.90 - 1.00 → Perfectly coherent, no contradictions.
+    * 0.80 - 0.89 → Mostly coherent, minor inconsistencies.
+    * 0.70 - 0.79 → Generally coherent, some gaps in reasoning.
+    * 0.50 - 0.69 → Noticeable logical gaps, but some validity.
+    * 0.30 - 0.49 → Weak logic, major contradictions.
+    * 0.10 - 0.29 → Severely flawed, mostly incoherent.
+    * 0.00 - 0.09 → No coherence, rationale contradicts answer.
+
+2. Self-Reflection Score: Assess the extent to which the rationale supports the answer draft. Assign a score between 0 and 1, where 1 indicates strong support.​
+    * 0.90 - 1.00 → Strong evidence, fully justifies the answer.
+    * 0.80 - 0.89 → Mostly justified, minor missing details.
+    * 0.70 - 0.79 → Some justification, but weak evidence.
+    * 0.50 - 0.69 → Weak support, rationale is vague.
+    * 0.30 - 0.49 → Rationale is incomplete, major gaps.
+    * 0.10 - 0.29 → Barely relevant or misleading.
+    * 0.00 - 0.09 → No justification, rationale contradicts answer.
+
+3. Draft Confidence Score: Estimate the likelihood that the answer draft is correct, based on the information provided in the rationale. Assign a score between 0 and 1, where 1 denotes high confidence in correctness.
+    * 0.90 - 1.00 → Highly reliable, well-supported by evidence.
+    * 0.80 - 0.89 → Mostly correct, minor uncertainties.
+    * 0.70 - 0.79 → Plausible but has notable gaps.
+    * 0.50 - 0.69 → Somewhat doubtful, but not entirely wrong.
+    * 0.30 - 0.49 → Likely incorrect, major issues.
+    * 0.10 - 0.29 → Almost certainly wrong.
+    * 0.00 - 0.09 → Fully incorrect, lacks any valid support.
+
+[Output Format]
+Please present your evaluation in the following JSON format:
+{
+  "self_consistency_score": <value>,
+  "self_reflection_score": <value>,
+  "draft_confidence_score": <value>
+}
+
+[Question]
+{{question}}
+
+[Answer Draft]
+{{answer_draft}}
+
+[Rationale]
+{{rationale}}

@@ -1,0 +1,15 @@
+version: '3.9'
+services:
+  qnode-query-engine:
+    build:
+      context: .
+      platforms:
+        - linux/amd64
+    container_name: queryengine
+    ports:
+      - "8001:8001"
+    environment:
+      JINA_API_KEY: ${JINA_API_KEY}
+      POSTGRESQL_PASSWORD: ${POSTGRESQL_PASSWORD}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT}
